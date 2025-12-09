@@ -1,0 +1,19 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  template: `
+    <div style="padding: 20px">
+      <h1>Лабораторна робота №3</h1>
+      <nav>
+        <a routerLink="/" style="margin-right: 15px">Головна</a>
+        <a routerLink="/news" style="margin-right: 15px">Новини</a>
+        <a routerLink="/profile" style="margin-right: 15px">Профіль</a>
+        <a routerLink="/login">Вхід</a>
+      </nav>
+      <hr>
+      <router-outlet></router-outlet>
+    </div>
+  `
+})
+export class AppComponent {}
